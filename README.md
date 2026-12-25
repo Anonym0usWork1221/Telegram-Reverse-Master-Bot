@@ -12,16 +12,9 @@ Telegram Reverse Master Bot
 Introduction
 -----
 Welcome to the Telegram Reverse Master Bot, a comprehensive bot designed to handle various reverse engineering, 
-hacking, and general functionalities. This bot is developed and maintained by Abdul Moez. It is intended 
+hacking, and general functionalities. It is intended 
 for educational and ethical use only, adhering to the GNU General Public License (GPL).
 
-----
-Author Information
-----
-* **Author**: Abdul Moez
-* **Email**: abdulmoez123456789@gmail.com
-* **Affiliation**: Undergraduate at Government College University (GCU) Lahore, Pakistan
-* **GitHub**: [Abdul Moez GitHub](https://github.com/Anonym0usWork1221/)
 * **Note**: This file does not provide extensive documentation for usage or for developers, but you can check the doc strings for more information.
 
 -----
